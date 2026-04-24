@@ -29,14 +29,11 @@ B(λ, T) = ε × (2hc² / λ⁵) × 1 / (exp(hc/(λ·k_B·T)) - 1)
 | Pydantic | 2.9.2 | 数据校验 |
 | Pandas | 2.2.3 | 数据分析与统计 |
 | pytest | 8.3.3 | 测试框架 |
-| Docker | - | 容器化运行 |
 
 ## 项目结构
 
 ```
 planck-fitting/
-├── Dockerfile              # Docker 镜像构建
-├── docker-compose.yml      # 容器编排
 ├── requirements.txt        # Python 依赖
 ├── README.md
 ├── src/
@@ -67,18 +64,6 @@ planck-fitting/
 ```
 
 ## 快速开始
-
-### Docker 运行（推荐）
-
-```bash
-# 运行主程序
-docker compose up planck-fitting
-
-# 运行测试
-docker compose run --rm planck-test
-```
-
-### 本地运行
 
 ```bash
 # 创建虚拟环境
